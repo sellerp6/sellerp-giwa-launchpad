@@ -29,7 +29,7 @@ import {
 
 /** Project preferences supplied by the operator. */
 export const PROJECT = {
-  name: 'Sellerp giwa',
+  name: 'GIWA PUMP',
   preferredOwnerFeePercent: 1.5,
 } as const;
 

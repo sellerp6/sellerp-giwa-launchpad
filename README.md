@@ -1,9 +1,9 @@
-# Sellerp giwa — GIWA Sepolia token launchpad
+# GIWA PUMP — GIWA Sepolia token launchpad
 
 A preview-first token launchpad for **GIWA Sepolia (chain ID 91342)** built with the
 **Ammora TypeScript SDK 0.4.4** (exact pin) and viem.
 
-Project preferences: `{"name":"Sellerp giwa","preferredOwnerFeePercent":1.5}`
+Project preferences: `{"name":"GIWA PUMP","preferredOwnerFeePercent":1.5}`
 
 Docs followed: <https://docs.ammora.org/#launchpad-builder>
 (launchpad guide: <https://docs.ammora.org/guides/launchpad>).
